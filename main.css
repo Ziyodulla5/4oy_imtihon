@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.container{
+    max-width: 1110px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header{
+    padding: 20px 0;
+}
+.header__nav{
+    display: flex;
+    justify-content: space-between ;
+}
+.header__list{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.header__link{
+    font-family: "Karla";
+    font-weight: 700;
+    font-size: 13px;
+    color: #837D88;
+    transition: 0.5s ease-in-out;
+}
+.header__link:hover{
+    color: #2D2641;
+}
+.header__btn{
+    width: 146px;
+    padding: 12px 0;
+    font-weight: 700;
+    font-size: 13px;
+    font-family: "Karla";
+    border: 2px solid #2C2830;
+    background-color: transparent;
+    transition: 0.5s ease-in-out;
+}
+.header__btn:hover{
+    color: #96A9C6;
+}
+.hero{
+    background-color: #2D2641;
+}
+.hero__wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.section__left{
+    max-width: 530px;
+    padding: 160px 0;
+}
+.heading{
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 64px;
+    font-family: "DM Serif Display";
+    margin-bottom: 15px;
+}
+.hero__text{
+    font-family: "Karla";
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+.hero__btn{
+    border: 2px solid #fff;
+    width: 146px;
+    padding: 12px 0;
+    background-color: transparent;
+    font-family: "Karla";
+    font-weight: 700;
+    font-size: 13px;
+    color: #fff;
+    transition: 0.5s ease-in-out;
+}
+.hero__btn:hover{
+    color: #000;
+    border: #000;
+}
+.hero__img{
+    position: absolute;
+    top: 100px;
+    right: 0;
+}
+.hero2{
+    margin-top: 300px;
+    margin-bottom: 160px;
+}
+.hero2__heading{
+    font-family: "DM Serif Display";
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 64px;
+    margin-bottom: 100px;
+}
+.ota{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.bola{
+    max-width: 350px;
+    width: 100%;
+}
+.hero2__pad{
+    font-family: "DM Serif Display";
+    font-weight: 400;
+    font-size: 28px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+.hero2__text{
+    font-family: "Karla";
+    font-weight: 400;
+    font-size: 16px;
+}
+.hero3{
+    background-color: #2D2641;
+    padding: 70px 0;
+    margin-bottom: 150px;
+}
+.hero3__wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero3__textbox{
+    max-width: 500px;
+    width: 100%;
+}
+.hero3__text{
+    font-family: "DM Serif Display";
+    font-size: 56px;
+    line-height: 56px;
+    font-weight: 400;
+    color: #fff;
+}
+.hero3__btn{
+    max-width: 160px;
+    width: 100%;
+    padding: 12px 0;
+    background-color:transparent ;
+    border: 2px solid #fff;
+    font-size: 13px;
+    font-family: "Karla";
+    font-weight: 700;
+    color: #fff;
+}
+.footer{
+    padding: 70px 0;
+    background-color: #FAFAFA;
+}
+.footer__top{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+.footer__ota{
+    display: flex;
+    justify-content: space-between;
+}
+.footer__bola{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer__wrapper{
+    display: flex;
+    gap: 15px;
+}
+.footer__link{
+    font-family: "Karla";
+    font-size: 13px;
+    font-weight: 700;
+    color: #2D2641;
+}
+.two{
+    color: #837D88;
+}
+.header__burger{
+    background-color: transparent;
+    border: none;
+    display: none;
+}
+@media(max-width:375px){
+    .header__burger{
+        display: block;
+    }
+    .header__list{
+        display: none;
+    }
+    .hero__wrapper{
+        padding-top: 550px;
+        flex-direction: column;
+        top: 0;
+        text-align: center;
+    }
+    .hero__img{
+        width: 375px;
+        height: 451px;
+    }
+    .heading{
+        font-size: 48px;
+    }
+    .ota{
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero2__heading{
+        font-size: 48px;
+    }
+    .hero3__wrapper{
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    .footer__top{
+        flex-direction: column;
+        gap: 32px;
+        text-align: center;
+    }
+    .footer__wrapper{
+        justify-content: center;
+    }
+    .footer__ota{
+        flex-direction: column;
+        gap: 100px;
+        text-align: center;
+    }
+}
